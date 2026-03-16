@@ -1,8 +1,8 @@
 Sistema de Biblioteca
 
-Projeto acadêmico desenvolvido para o **PIM III (Projeto Integrado Multidisciplinar)** do curso de **CST em Análise e Desenvolvimento de Sistemas – UNIP**.
+Projeto acadêmico desenvolvido para o PIM III (Projeto Integrado Multidisciplinar) do curso de CST em Análise e Desenvolvimento de Sistemas – UNIP.
 
-O objetivo do projeto é desenvolver um **sistema de biblioteca em C#**, com interface gráfica em **Windows Forms**, para auxiliar no controle de livros, usuários, empréstimos e devoluções, organizando os processos de forma mais prática, rápida e segura.
+O objetivo do projeto é desenvolver um sistema de biblioteca em C#, com interface gráfica em Windows Forms, para auxiliar no controle de livros, usuários, empréstimos e devoluções, organizando os processos de forma mais prática, rápida e segura.
 
 
 
